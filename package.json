@@ -1,5 +1,5 @@
 {
-  "name": "extension-slot-core-1",
+  "name": "react-extension-slot",
   "type": "module",
   "version": "0.0.0",
   "main": "dist/index.js",
@@ -44,5 +44,30 @@
     "typescript-eslint": "^8.46.3",
     "vite": "^7.2.2",
     "vite-plugin-dts": "^4.5.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/senthil-athiban/extension-slot.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "extension",
+    "slot",
+    "react",
+    "plugin",
+    "extension-slot"
+  ],
+  "author": "Senthil Athiban",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/senthil-athiban/extension-slot/issues"
+  },
+  "homepage": "https://github.com/senthil-athiban/extension-slot#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
